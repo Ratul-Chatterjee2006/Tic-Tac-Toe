@@ -25,7 +25,7 @@ public class tictactoe
         {
         System.out.println("Welcome To The Game Of Tic-Tac-Toe");
         System.out.println("Press '1' If You Want To Play Against Your Friend");
-        System.out.println("Press '2' To Play Against AI");
+        System.out.println("Press '2' To Play Against Computer");
         System.out.println("Press '3' To Exit");
         System.out.print("Enter Choice: ");
         try{
@@ -71,9 +71,9 @@ public class tictactoe
                 Game game=new Game(player);
                  int k;
                 do{
-                System.out.println("Press '1' for playing with AI in Easy Mode ");
-                System.out.println("Press '2' for playing AI in Medium Mode");
-                System.out.println("Press '3' for Playing with AI in Hard Mode");
+                System.out.println("Press '1' for playing with Computer in Easy Mode ");
+                System.out.println("Press '2' for playing Computer in Medium Mode");
+                System.out.println("Press '3' for Playing with Computer in Hard Mode");
                 System.out.print("Enter Choice: ");
                 try{
                 k=sc.nextInt();
@@ -265,21 +265,21 @@ class Game
                 Play.aimedium();
             else if(k==3)
                 Play.aihard();
-            System.out.println("AI Places its Move!");
+            System.out.println("Computer Places its Move!");
             board.printboard();
             winner=board.checkwin();
          }
          if (winner == 1) {
         if (Play.player1Symbol() == 'X')
-            System.out.println("Game Over\nResult: YOU beat the AI!");
+            System.out.println("Game Over\nResult: YOU beat the Computer!");
         else
-            System.out.println("Game Over\nResult: AI beats YOU!");
+            System.out.println("Game Over\nResult: Computer beats YOU!");
         }
          else if (winner == 2) {
         if (Play.player1Symbol() == 'O')
-            System.out.println("Game Over\nResult: YOU beat the AI!");
+            System.out.println("Game Over\nResult: YOU beat the Computer!");
         else
-            System.out.println("Game Over\nResult: AI beats YOU!");
+            System.out.println("Game Over\nResult: Computer beats YOU!");
          }
 
     }
